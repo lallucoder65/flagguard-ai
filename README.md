@@ -7,7 +7,7 @@ FlagGuard AI audits repositories against live **Flagsmith** environments, classi
 
 > **Live GitHub Actions PR Bot Proof:** See [Pull Request #1](https://github.com/lallucoder65/flagguard-ai/pull/1) for a live, automated FlagGuard lifecycle audit report and AI risk breakdown posted by `github-actions[bot]`.
 ---
-
+> **Demo Video:**(https://youtu.be/OevlASVCJGg)
 
 ## Native MCP Server (Cursor / Claude Desktop)
 
